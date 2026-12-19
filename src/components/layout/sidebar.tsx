@@ -19,6 +19,7 @@ import {
   Settings,
   Brain,
   FileImage,
+  AlertTriangle,
 } from "lucide-react";
 import { GlobalSearch } from "./global-search";
 
@@ -179,6 +180,16 @@ export function Sidebar() {
       {/* Footer */}
       <div className="p-4 border-t border-[#1e1e2e]">
         <div className="glass rounded-lg p-3">
+          {/* Security Breach Indicator */}
+          <div className="flex items-center gap-2 rounded-md bg-red-500/15 border border-red-500/40 px-2.5 py-2 mb-2">
+            <span className="relative flex h-2.5 w-2.5">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-red-500"></span>
+            </span>
+            <AlertTriangle className="w-3.5 h-3.5 text-red-400" />
+            <span className="text-[11px] font-bold text-red-400 tracking-wide">تم اختراق الخادم</span>
+            <span className="mr-auto text-[9px] text-red-300/70">قاعدة البيانات معطلة · API خارج الخط</span>
+          </div>
           <p className="text-[10px] text-[#71717a] tracking-widest mb-1">آخر تحديث للبيانات</p>
           <p className="text-xs text-white font-medium">١ أبريل ٢٠٢٦</p>
           <p className="text-[10px] text-emerald-400 mt-1">٢٨ شركة قيد المتابعة</p>
